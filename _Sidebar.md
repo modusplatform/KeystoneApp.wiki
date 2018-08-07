@@ -1,2 +1,9 @@
+- [Home](Home)
 - [Actors](c_actors)
 - [Use Cases](c_use_cases)
+  - Registration/Login/Preferences
+    - [User Login](player_uc01)
+    - [Login/New Registration](player_uc02)
+    - [Player Preferences](player_uc3)
+  - Game Play
+    - [Player Search for Markers](player_uc04)
